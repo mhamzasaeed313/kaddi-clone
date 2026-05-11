@@ -1,0 +1,25 @@
+#nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4px;
+}
+#links {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+  margin-left: auto;
+}
+
+#links li a {
+  white-space: nowrap; 
+  text-decoration: none;
+  color: black;
+  font-size: 15px;
+  font-family:Impact, 'Arial Narrow Bold', ;
+}
+#icon{
+  display: flex;
+  gap: 15px;
+}
+
